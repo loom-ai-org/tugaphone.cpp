@@ -1,3 +1,5 @@
+> **This functionality is now native to o2i loom exports. This repository is no longer needed or maintained.**
+
 # tugaphone.cpp
 
 A C++17 port of [tugaphone](https://github.com/TigreGotico/tugaphone), which turns Portuguese text into IPA for the dialects of Portugal, Brazil, Africa and Asia. The output is the same as the Python package 1.7.1, byte for byte. See [PARITY.md](PARITY.md) for the tests and the list of the ported names.
